@@ -20,6 +20,7 @@ Relatórios e resoluções das atividades propostas na disciplina **Paradigmas d
 * [Relatório 08](exercicios-da-disciplina/relatorio-08-python)
 * [Relatório 09](exercicios-da-disciplina/relatorio-09-ruby)
 * [Relatório 10](exercicios-da-disciplina/relatorio-10-javascript)
+* [Relatório 11](exercicios-da-disciplina/relatorio-11-java)
 
 > Novos relatórios serão adicionados conforme as atividades da disciplina forem realizadas.
 
