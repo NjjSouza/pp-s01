@@ -21,6 +21,8 @@ Relatórios e resoluções das atividades propostas na disciplina **Paradigmas d
 * [Relatório 09](exercicios-da-disciplina/relatorio-09-ruby)
 * [Relatório 10](exercicios-da-disciplina/relatorio-10-javascript)
 * [Relatório 11](exercicios-da-disciplina/relatorio-11-java)
+* [Relatório 12](exercicios-da-disciplina/relatorio-12-haskel)
+* [Relatório 13](exercicios-da-disciplina/relatorio-13-lisp)
 
 > Novos relatórios serão adicionados conforme as atividades da disciplina forem realizadas.
 
