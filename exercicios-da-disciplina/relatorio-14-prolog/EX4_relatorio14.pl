@@ -1,6 +1,4 @@
-% ==========================================
 % RELATÓRIO 14 - EXERCÍCIO 4: LINHAGEM
-% ==========================================
 
 % fatos: linhagem de treinamento (mestre, discípulo)
 mestre(hashirama, hiruzen).
@@ -46,7 +44,7 @@ linhagem(M, D) :-
 % consulta equivalente no modo interativo:
 % ?- linhagem(jiraiya, Discipulo).
 
-% ponto de entrada automático para execução no OneCompiler
+% ponto de entrada automático para execução no SWISH Prolog
 :- initialization(main).
 
 main :-
@@ -56,5 +54,4 @@ main :-
     % sort remove duplicatas e ordena alfabeticamente
     sort(Lista, ListaSemDup),
     % maplist(writeln, ListaSemDup) percorre cada elemento e imprime com quebra de linha
-    maplist(writeln, ListaSemDup),
-    halt.
+    maplist(writeln, ListaSemDup).

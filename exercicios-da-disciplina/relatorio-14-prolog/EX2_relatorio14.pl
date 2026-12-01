@@ -1,6 +1,4 @@
-% ==========================================
 % RELATÓRIO 14 - EXERCÍCIO 2: NINJA VERSÁTIL
-% ==========================================
 
 % fatos: vila de origem (ninja, vila)
 vila(naruto, konoha).
@@ -58,7 +56,7 @@ ninja_versatil(Ninja) :-
 % consulta equivalente no modo interativo:
 % ?- ninja_versatil(Ninja).
 
-% ponto de entrada automático para execução no OneCompiler
+% ponto de entrada automático para execução no SWISH Prolog
 :- initialization(main).
 
 main :-
@@ -68,5 +66,4 @@ main :-
     % sort remove duplicatas e ordena alfabeticamente
     sort(Lista, ListaSemDup),
     % maplist(writeln, ListaSemDup) percorre cada elemento e imprime com quebra de linha
-    maplist(writeln, ListaSemDup),
-    halt.
+    maplist(writeln, ListaSemDup).

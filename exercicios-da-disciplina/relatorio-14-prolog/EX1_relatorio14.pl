@@ -1,6 +1,4 @@
-% ==========================================
 % RELATÓRIO 14 - EXERCÍCIO 1: APRENDIZ DE ELITE
-% ==========================================
 
 % fatos: linhagem de treinamento (mestre, discípulo)
 mestre(kakashi, naruto).
@@ -27,7 +25,7 @@ aprendiz_de_elite(Ninja) :-
 % consulta equivalente no modo interativo:
 % ?- aprendiz_de_elite(Ninja).
 
-% ponto de entrada automático para execução no OneCompiler
+% ponto de entrada automático para execução no SWISH Prolog
 :- initialization(main).
 
 main :-
@@ -37,5 +35,4 @@ main :-
     % sort remove duplicatas e ordena alfabeticamente
     sort(Lista, ListaSemDup),
     % maplist(writeln, ListaSemDup) percorre cada elemento e imprime com quebra de linha
-    maplist(writeln, ListaSemDup),
-    halt.
+    maplist(writeln, ListaSemDup).
