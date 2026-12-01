@@ -24,6 +24,7 @@ Relatórios e resoluções das atividades propostas na disciplina **Paradigmas d
 * [Relatório 12](exercicios-da-disciplina/relatorio-12-haskel)
 * [Relatório 13](exercicios-da-disciplina/relatorio-13-lisp)
 * [Relatório 14](exercicios-da-disciplina/relatorio-14-prolog)
+* [Relatório 15](exercicios-da-disciplina/relatorio-15-prolog)
 
 > Novos relatórios serão adicionados conforme as atividades da disciplina forem realizadas.
 
